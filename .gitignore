@@ -1,0 +1,15 @@
+# Keep private data out of this public repository
+*.zip
+*.wav
+*.mp3
+metadata.tsv
+clips/
+data/
+tokens/
+adapters/
+exp_lora/
+checkpoint-*/
+*.safetensors
+*.pt
+__pycache__/
+.ipynb_checkpoints/
